@@ -1,5 +1,9 @@
 # Dracaena Yellow Coast chat summary
 
+Canonical living card (Russian, current state): [`plants/dracaena-yellow-coast.md`](plants/dracaena-yellow-coast.md)
+
+Plant-card template for any other plant: [`plants/_TEMPLATE.md`](plants/_TEMPLATE.md)
+
 This file is a handoff for any future agent. It summarizes the full user chat about one plant, what has already happened, and how to continue the conversation without losing context.
 
 ## What this chat is about
