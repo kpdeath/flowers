@@ -16,7 +16,8 @@ Slug: латиница, строчные, дефисы. Пример: `dracaena-
 
 | Растение | Файл | Статус |
 |---|---|---|
-| Драцена Елоу Кост | [`dracaena-yellow-coast.md`](dracaena-yellow-coast.md) | посажена в PON, 12.11.2026 |
+| Драцена Елоу Кост | [`dracaena-yellow-coast.md`](dracaena-yellow-coast.md) | посажена в PON + ~20–30% OrchidPON, 12.11.2026 |
+| Цикас революта | [`cycas-revoluta.md`](cycas-revoluta.md) | пересажен 17.02.2026 в грунт для цикаса, автополив |
 
 ## Как завести новое растение
 
